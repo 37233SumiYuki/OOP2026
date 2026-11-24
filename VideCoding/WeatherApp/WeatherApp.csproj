@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows7.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\Icons\cloudy.png" />
+    <None Remove="Assets\Icons\drizzle.png" />
+    <None Remove="Assets\Icons\fog.png" />
+    <None Remove="Assets\Icons\mostly-sunny.png" />
+    <None Remove="Assets\Icons\partly-cloudy.png" />
+    <None Remove="Assets\Icons\rain.png" />
+    <None Remove="Assets\Icons\shower.png" />
+    <None Remove="Assets\Icons\snow.png" />
+    <None Remove="Assets\Icons\sunny.png" />
+    <None Remove="Assets\Icons\thunder.png" />
+    <None Remove="Assets\Icons\unknown.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Icons\drizzle.png" />
+    <Resource Include="Assets\Icons\fog.png" />
+    <Resource Include="Assets\Icons\mostly-sunny.png" />
+    <Resource Include="Assets\Icons\partly-cloudy.png" />
+    <Resource Include="Assets\Icons\rain.png" />
+    <Resource Include="Assets\Icons\shower.png" />
+    <Resource Include="Assets\Icons\snow.png" />
+    <Resource Include="Assets\Icons\sunny.png" />
+    <Resource Include="Assets\Icons\thunder.png" />
+    <Resource Include="Assets\Icons\unknown.png" />
+  </ItemGroup>
+
+</Project>
