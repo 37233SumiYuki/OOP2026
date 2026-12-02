@@ -38,7 +38,7 @@ namespace Sample0415
                 for (int j = 0; j < num; j++)
                 {
                     Console.Write("*");
-                }Console.WriteLine();
+                }Console.WriteLine();  
             }
             
         }
